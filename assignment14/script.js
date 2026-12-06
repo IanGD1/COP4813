@@ -389,6 +389,7 @@ function displayStep() {
         actionButtons.appendChild(button);
     });
 
+    feedbackBox.classList.add("hidden");
     feedbackBox.classList.remove("visible", "correct", "incorrect");
     continueButton.classList.remove("visible");
 }
@@ -411,7 +412,7 @@ function chooseAction(option, selectedButton) {
         option.correct ? "correct-choice" : "incorrect-choice"
     );
 
-    feedbackBox.classList.remove("correct", "incorrect");
+    feedbackBox.classList.remove("hidden", "correct", "incorrect");
     feedbackBox.classList.add("visible");
 
     feedbackBox.classList.add(
