@@ -1,1 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Challenge - IT Troubleshooter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
 
+    <header class="top-bar">
+        <div class="logo">TECH CHALLENGE</div>
+        <div class="subtitle">IT TROUBLESHOOTER SIMULATOR</div>
+    </header>
+
+    <main class="game-container">
+
+        <section id="welcome-screen" class="screen active">
+            <div class="welcome-icon">💻</div>
+            <h1>IT Troubleshooter</h1>
+            <p class="intro">
+                Welcome to the IT department! Your job is to diagnose
+                technical problems, make smart decisions, and keep
+                the company's technology running.
+            </p>
+
+            <div class="mission-preview">
+                <h2>Your Assignment</h2>
+                <ul>
+                    <li>5 realistic IT troubleshooting missions</li>
+                    <li>Investigate technical problems</li>
+                    <li>Choose actions and solve issues</li>
+                    <li>Earn points for good decisions</li>
+                </ul>
+            </div>
+
+            <button id="start-button" class="primary-button">
+                Start Working
+            </button>
+        </section>
+
+        <section id="game-screen" class="screen">
+            <div class="status-bar">
+                <span id="mission-number">MISSION 1 / 5</span>
+                <span id="score-display">SCORE: 0</span>
+            </div>
+
+            <div class="progress-track">
+                <div id="progress-bar"></div>
+            </div>
+
+            <div class="mission-card">
+                <div class="mission-category" id="mission-category">
+                    NETWORK SUPPORT
+                </div>
+
+                <h1 id="mission-title">No Internet Connection</h1>
+
+                <p id="mission-description"></p>
+
+                <div class="symptoms-box">
+                    <h3>Diagnostic Information</h3>
+                    <ul id="symptoms-list"></ul>
+                </div>
+
+                <div class="action-section">
+                    <h3>What would you do?</h3>
+                    <div id="action-buttons"></div>
+                </div>
+
+                <div id="feedback-box" class="feedback-box hidden">
+                    <h3 id="feedback-title"></h3>
+                    <p id="feedback-text"></p>
+                    <button id="continue-button" class="primary-button">
+                        Continue
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="results-screen" class="screen">
+            <div class="welcome-icon">🏆</div>
+            <h1>Shift Complete!</h1>
+
+            <p class="intro">
+                You've finished your troubleshooting shift.
+                Here's how you performed.
+            </p>
+
+            <div class="results-card">
+                <div class="final-score">
+                    <span id="final-score">0</span>
+                    <small>POINTS</small>
+                </div>
+
+                <h2 id="performance-rating">IT Trainee</h2>
+                <p id="results-message"></p>
+
+                <div class="results-details">
+                    <p>Missions completed: <strong id="completed-missions">5</strong></p>
+                    <p>Best score: <strong id="high-score">0</strong></p>
+                </div>
+            </div>
+
+            <button id="restart-button" class="primary-button">
+                Play Again
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>TECH CHALLENGE | IT TROUBLESHOOTER</p>
+        <p>COP4813 - Assignment 14</p>
+    </footer>
+
+</body>
+</html>
