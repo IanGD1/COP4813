@@ -377,7 +377,16 @@ function displayStep() {
     prompt.textContent = step.prompt;
     actionButtons.appendChild(prompt);
 
-    step.options.forEach(option => {
+    const shuffledOptions = [...step.options];
+
+// Randomize the order of the answer choices
+for (let i = shuffledOptions.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffledOptions[i], shuffledOptions[j]] =
+        [shuffledOptions[j], shuffledOptions[i]];
+}
+
+shuffledOptions.forEach(option => {
         const button = document.createElement("button");
         button.className = "action-button";
         button.textContent = option.text;
